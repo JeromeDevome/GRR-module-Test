@@ -2,11 +2,16 @@
 
 Module de démonstration pour [GRR](https://github.com/JeromeDevome/GRR). Il permet de vérifier que l'import, l'installation et l'activation d'un module externe fonctionnent, et peut servir de base pour écrire un module.
 
-Compatible avec GRR >= 4.0.1
+## Compatibilité
+
+| Version du module | Versions de GRR | État |
+| --- | --- | --- |
+| [1.1.0](https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.1.0) | 4.0.1 et suivantes | Maintenue |
+| [1.0.0](https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.0.0) | 3.3.2 à 3.4.0 | Plus maintenue |
 
 ## Installation
 
-1. Télécharger `devome__test_module.zip` depuis la [dernière release](https://github.com/JeromeDevome/GRR-module-Test/releases/latest). Ne pas utiliser les archives « Source code » de GitHub : le nom du dossier qu'elles contiennent ne convient pas à GRR.
+1. Télécharger `devome__test_module.zip` depuis la release qui correspond à votre version de GRR (voir le tableau ci-dessus). Ne pas utiliser les archives « Source code » de GitHub : le nom du dossier qu'elles contiennent ne convient pas à GRR.
 2. Dans l'administration de GRR, ouvrir la page « Modules » (réservée aux administrateurs généraux) et importer le fichier ZIP.
 3. Dans la liste des modules externes, cliquer sur « Installer », puis activer le module.
 
@@ -16,7 +21,7 @@ Il est aussi possible de décompresser l'archive directement dans `personnalisat
 
 ## Vérification
 
-- Dans la liste des modules externes, « Test module » apparaît comme activé..
+- Dans la liste des modules externes, « Test module » apparaît comme activé.
 
 ## Contenu
 
@@ -25,6 +30,10 @@ Il est aussi possible de décompresser l'archive directement dans `personnalisat
 | `infos.php` | Nom, description, version, auteur et versions de GRR prévues |
 | `installation.php` | Classe `Module` : enregistre le module dans la table `_modulesext` à l'installation |
 | `controleur.php` | Code appelé par GRR à chaque point d'accroche ; ajoute le texte à `hookHeader1` |
+
+## Lien
+
+[Fiche du module sur le site de GRR](https://site.devome.com/fr/modules-grr/720-test)
 
 ## Licence
 
