@@ -46,6 +46,22 @@ Les hooks `vocab`, `hookReservation` et `hookTachesAuto` n'insèrent pas de HTML
 | `controleur.php` | Code appelé par GRR à chaque point d'accroche ; affiche le nom des hooks HTML |
 | `admin.php` | Page d'administration du module |
 
+## Changelog
+
+### 1.2.0
+
+- Le nom de chaque hook HTML est affiché, surligné en jaune, à l'endroit où il insère du contenu. Il remplace le texte « Test Module ! ».
+- Nouvelle page d'administration, qui permet de masquer ces repères (GRR 4.6.9 et suivantes).
+- Sécurité : blocage de l'appel direct de `controleur.php`.
+
+### 1.1.0
+
+- Compatibilité avec GRR 4 (4.0.1 et suivantes) : le module transmet son contenu à GRR par `$CtnHook` au lieu de l'afficher directement. **Cette version ne prend plus en charge GRR 3.**
+
+### 1.0.0
+
+- Première version, pour GRR 3.3.2 à 3.4.0.
+
 ## Lien
 
 [Fiche du module sur le site de GRR](https://site.devome.com/fr/modules-grr/720-test)
