@@ -11,7 +11,7 @@ $module_administrable = true;
 $module_repertoire = "devome__test_module"; // Nom de dossier = Autheur + __ + nom du module ( un espace = _ ), que des caractere alphanumiric sans accent
 $module_ref = "devome__test_module"; // Unique ne doit pas changer pendant la durer de vie du module, la valeur est égal au nom de dossier à la premiere version du module
 
-$module_version_grr_mini = "4.6.9";
+$module_version_grr_mini = "4.0.1";
 $module_version_grr_max = "";
 
 

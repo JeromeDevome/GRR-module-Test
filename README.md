@@ -6,7 +6,7 @@ Module de démonstration pour [GRR](https://github.com/JeromeDevome/GRR). Il per
 
 | Version du module | Versions de GRR | État |
 | --- | --- | --- |
-| 1.2.0 | 4.6.9 et suivantes (page d'administration : 4.6.9 et suivantes) | Maintenue |
+| 1.2.0 | 4.0.1 et suivantes (page d'administration : 4.6.9 et suivantes) | Maintenue |
 | [1.1.0](https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.1.0) | 4.0.1 et suivantes | Remplacée par la 1.2.0 |
 | [1.0.0](https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.0.0) | 3.3.2 à 3.4.0 | Plus maintenue |
 
