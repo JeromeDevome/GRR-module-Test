@@ -20,19 +20,19 @@ jobs:
       - name: Create module archive
         shell: pwsh
         run: |
-          $staging = Join-Path $env:TEMP "devome__test"
+          $staging = Join-Path $env:TEMP "devome__test_module"
           Remove-Item $staging -Recurse -Force -ErrorAction SilentlyContinue
           New-Item $staging -ItemType Directory | Out-Null
 
-          $moduleFiles = Get-ChildItem devome__test -Force -ErrorAction SilentlyContinue
+          $moduleFiles = Get-ChildItem devome__test_module -Force -ErrorAction SilentlyContinue
           if ($moduleFiles) {
-            Copy-Item devome__test\* $staging -Recurse -Force
+            Copy-Item devome__test_module\* $staging -Recurse -Force
           } else {
             Copy-Item *.php $staging -Force
             Copy-Item README.md, LICENSE $staging -Force -ErrorAction SilentlyContinue
           }
 
-          Compress-Archive -Path $staging -DestinationPath (Join-Path $PWD "devome__test.zip") -Force
+          Compress-Archive -Path $staging -DestinationPath (Join-Path $PWD "devome__test_module.zip") -Force
 
       - name: Set release name and upload archive
         env:
@@ -51,6 +51,6 @@ jobs:
           }
 
           gh api --method PATCH "repos/$env:GITHUB_REPOSITORY/releases/$releaseId" `
-            --field name="devome__test"
+            --field name="devome__test_module"
 
-          gh release upload "$releaseTag" devome__test.zip --clobber
+          gh release upload "$releaseTag" devome__test_module.zip --clobber

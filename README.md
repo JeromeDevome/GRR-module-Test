@@ -1,13 +1,31 @@
-Module permetant de tester l'import de module externe.
+# Module Test pour GRR
+
+Module de démonstration pour [GRR](https://github.com/JeromeDevome/GRR). Il permet de vérifier que l'import, l'installation et l'activation d'un module externe fonctionnent, et peut servir de base pour écrire un module.
 
 Compatible avec GRR >= 4.0.1
 
-Pour l'installer :
+## Installation
 
--Télécharger le zip
+1. Télécharger `devome__test_module.zip` depuis la [dernière release](https://github.com/JeromeDevome/GRR-module-Test/releases/latest). Ne pas utiliser les archives « Source code » de GitHub : le nom du dossier qu'elles contiennent ne convient pas à GRR.
+2. Dans l'administration de GRR, ouvrir la page « Modules » (réservée aux administrateurs généraux) et importer le fichier ZIP.
+3. Dans la liste des modules externes, cliquer sur « Installer », puis activer le module.
 
--Dans l'administration de GRR importer le fichier ZIP
+Si le formulaire d'import n'apparaît pas, vérifier que `$gc_upload_Module` vaut `1` dans la configuration de GRR. Les dossiers `temp/` et `personnalisation/modules/` doivent être accessibles en écriture.
 
--Cliquez sur "Installer" puis sur "Activer"
+Il est aussi possible de décompresser l'archive directement dans `personnalisation/modules/`, puis de reprendre à l'étape 3.
 
--Retourner sur le planning , vous devriez voir en apparaitre "Test Module !"
+## Vérification
+
+- Dans la liste des modules externes, « Test module » apparaît comme activé..
+
+## Contenu
+
+| Fichier | Rôle |
+| --- | --- |
+| `infos.php` | Nom, description, version, auteur et versions de GRR prévues |
+| `installation.php` | Classe `Module` : enregistre le module dans la table `_modulesext` à l'installation |
+| `controleur.php` | Code appelé par GRR à chaque point d'accroche ; ajoute le texte à `hookHeader1` |
+
+## Licence
+
+GNU GPL v3, voir le fichier [LICENSE](LICENSE).
