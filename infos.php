@@ -2,7 +2,7 @@
 
 $module_nom = "Test module";
 $module_description = "Affiche le nom des hooks, surligné en jaune, et montre comment administrer un module.";
-$module_version = "1.2.0";
+$module_version = "1.2.1";
 $module_versionBDD = 1; // A incrémenté a chaque modification de BDD
 $module_autheur = "JeromeB - DEVOME";
 $module_copyright = "<a href='https://boutique.devome.com/'>Licence GPL</a>";

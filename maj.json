@@ -2,6 +2,14 @@
     "ref": "devome__test_module",
     "versions": [
         {
+            "version": "1.2.1",
+            "date": "2026-12-29",
+            "grr_mini": "4.0.1",
+            "grr_max": "",
+            "url": "https://github.com/JeromeDevome/GRR-module-Test/releases/tag/v1.2.1",
+            "notes": "Information sur les mises à jour."
+        },
+        {
             "version": "1.2.0",
             "date": "2026-12-26",
             "grr_mini": "4.0.1",
