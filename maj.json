@@ -1,0 +1,27 @@
+{
+    "ref": "devome__test_module",
+    "versions": [
+        {
+            "version": "1.2.0",
+            "date": "2026-12-26",
+            "grr_mini": "4.0.1",
+            "grr_max": "",
+            "url": "https://github.com/JeromeDevome/GRR-module-Test/releases/tag/v1.2.0",
+            "notes": "Nom des hooks surligné, page d'administration (GRR 4.6.9 et suivantes)."
+        },
+        {
+            "version": "1.1.0",
+            "grr_mini": "4.0.1",
+            "grr_max": "",
+            "url": "https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.1.0",
+            "notes": "Compatibilité avec GRR 4."
+        },
+        {
+            "version": "1.0.0",
+            "grr_mini": "3.3.2",
+            "grr_max": "3.4.0",
+            "url": "https://github.com/JeromeDevome/GRR-module-Test/releases/tag/V1.0.0",
+            "notes": "Première version, pour GRR 3."
+        }
+    ]
+}

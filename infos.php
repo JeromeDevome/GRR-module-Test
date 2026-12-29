@@ -14,6 +14,10 @@ $module_ref = "devome__test_module"; // Unique ne doit pas changer pendant la du
 $module_version_grr_mini = "4.0.1";
 $module_version_grr_max = "";
 
+// Vérification des mises à jour : URL https d'un fichier JSON décrivant les versions publiées (voir maj.json).
+// Vide = GRR interroge le serveur DEVOME avec $module_ref.
+$module_url_maj = "https://github.com/JeromeDevome/GRR-module-Test/releases/latest/download/maj.json";
+
 
 
 
